@@ -43,12 +43,12 @@ https://github.com/user-attachments/assets/8e7d0db2-caab-4949-962f-cd4da7ffe551
 
 #### Commercial Sales & Contracting Automation
 **Automated pipeline / commercial workflow tool.**  
-- **The Problem:** *[1 sentence on manual data entry / commercial friction]*
-- **The Solution:** *[1–2 sentences on what the app automates and the business outcome]*
+- **The Problem:** A series of unconnected, manual, paper based sales phases (quote -> contract -> SAP account) was creating significant process friction, poor UX and CX, duplication and errors.
+- **The Solution:** A complete solution from quote to account creation, with built-in approval loops. Zero friction, fully digital end to end, and complete at-a-glance insight into the pipeline.
 
-**Stack:** `JavaScript` • `Google Workspace` • `[Other Tech]`
+**Stack:** `JavaScript` • `Google Workspace` • `HTML / CSS` • `DocuSign API`
 
-*(Drag & drop your Sales App .mp4 clip on the line below)*
+https://github.com/user-attachments/assets/c00f683c-4627-484e-a7e2-556401957098
 
 ---
 
@@ -56,7 +56,7 @@ https://github.com/user-attachments/assets/8e7d0db2-caab-4949-962f-cd4da7ffe551
 **Gamified, space-themed mathematics preparation platform built for my 10-year-old son. Shared freely.**  
 Turns Key Stage 2 curriculum revision into an interactive progression game with instant feedback and adaptive difficulty.
 
-**Stack:** `JavaScript` • `HTML5 / CSS3`
+**Stack:** `JavaScript` • `HTML / CSS`
 
 https://github.com/user-attachments/assets/c30163ef-8b48-4768-85bc-4ce02f7e80fa
 
